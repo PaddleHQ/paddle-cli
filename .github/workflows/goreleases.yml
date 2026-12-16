@@ -113,7 +113,7 @@ jobs:
           go-version-file: go.mod
 
       - name: Install syft
-        uses: step-security/action-install-gh-release@fcc32674e8d9158ed77bb8ec6d54b7d49ed259b9 # v3.0.0
+        uses: step-security/action-install-gh-release@6c3978a857c9507ec944b7300ad27b70bed06154 # v4.0.0
         with:
           repo: anchore/syft
           rename-to: syft
